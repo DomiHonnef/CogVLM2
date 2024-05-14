@@ -1,5 +1,5 @@
 """
-This is a demo for using CogVLM2 in CLI
+This is a demo for using CogVLM2 in CLI using Single GPU.
 Strongly suggest to use GPU with bfloat16 support, otherwise, it will be slow.
 Mention that only one picture can be processed at one conversation, which means you can not replace or insert another picture during the conversation.
 """
